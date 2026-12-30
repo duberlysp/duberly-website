@@ -782,6 +782,74 @@ nav.main-nav button { font-size: 0.76rem; letter-spacing: 0.1em; }
   object-position: center;
 }
 
+
+/* PORTAFOLIO PROFESIONAL: VOZ Y PERFORMANCE */
+#voz-performance { --vp-ink: var(--text-primary); --vp-muted: var(--text-secondary); --vp-accent: var(--accent-light); }
+#voz-performance .vp-hero { display:grid; grid-template-columns:minmax(0, 1.45fr) minmax(220px, .75fr); align-items:center; gap:clamp(1.6rem,4vw,3.2rem); margin-bottom:2.25rem; }
+#voz-performance .vp-eyebrow { color: var(--vp-accent); font-size:.7rem; letter-spacing:.16em; font-weight:600; text-transform:uppercase; }
+#voz-performance .vp-hero h1 { font-size:clamp(2.5rem,5.8vw,4.5rem); line-height:.99; font-weight:400; letter-spacing:-.035em; margin:.65rem 0 1rem; }
+#voz-performance .vp-subtitle { color:var(--vp-accent); font-size:.88rem; margin:0 0 1.15rem; line-height:1.6; }
+#voz-performance .vp-lead { color:var(--vp-ink); font-size:clamp(1rem,1.8vw,1.18rem); font-weight:400; line-height:1.7; margin-bottom:.9rem; }
+#voz-performance .vp-intro, #voz-performance .vp-service-head>p:last-child { color:var(--vp-muted); font-size:.98rem; line-height:1.72; }
+#voz-performance .vp-portrait { margin:0; position:relative; border-radius:16px; overflow:hidden; border:1px solid rgba(158,212,226,.14); background:var(--surface-color); box-shadow:0 16px 40px rgba(0,0,0,.32); }
+#voz-performance .vp-portrait img { width:100%; aspect-ratio:3/4; display:block; object-fit:cover; object-position:center; }
+#voz-performance .vp-portrait figcaption { color:var(--text-primary); font-size:.61rem; letter-spacing:.12em; padding:.65rem .8rem; }
+#voz-performance .vp-actions { display:flex; align-items:center; flex-wrap:wrap; gap:.6rem; margin-top:1.35rem; }
+#voz-performance .vp-primary,#voz-performance .vp-secondary { display:inline-flex; align-items:center; justify-content:center; gap:.65rem; min-height:44px; padding:.65rem .95rem; border-radius:7px; font-size:.82rem; text-decoration:none; font-weight:600; transition:background .2s,border-color .2s; }
+#voz-performance .vp-primary { background:var(--vp-accent); color:#102126; border:1px solid var(--vp-accent); }
+#voz-performance .vp-primary:hover { background:#c2eaf3; }
+#voz-performance .vp-secondary { border:1px solid rgba(158,212,226,.30); color:var(--text-primary); background:rgba(30,58,61,.14); }
+#voz-performance .vp-secondary:hover { border-color:var(--vp-accent); background:rgba(59,110,114,.28); }
+#voz-performance a:focus-visible, .vp-services-entry button:focus-visible { outline:2px solid var(--vp-accent,var(--accent-light)); outline-offset:4px; }
+#voz-performance .vp-summary { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); border:1px solid rgba(158,212,226,.11); border-radius:12px; margin:2rem 0 3.5rem; background:rgba(20,40,52,.14); overflow:hidden; }
+#voz-performance .vp-summary>div { display:flex; flex-direction:column; padding:1rem; border-right:1px solid rgba(158,212,226,.11); }
+#voz-performance .vp-summary>div:last-child { border:0; }
+#voz-performance .vp-summary span { color:var(--vp-accent); font-size:.66rem; letter-spacing:.13em; }
+#voz-performance .vp-summary strong { font-weight:500; font-family:var(--font-serif); font-size:1.15rem; color:var(--vp-ink); }
+#voz-performance .vp-summary small { font-size:.77rem; color:var(--vp-muted); }
+#voz-performance .vp-service { border-top:1px solid rgba(158,212,226,.15); padding-top:1.9rem; margin-top:3.2rem; }
+#voz-performance .vp-service-head { max-width:830px; margin-bottom:1.35rem; }
+#voz-performance .vp-service-head h2,#voz-performance .vp-end h2 { font-weight:400; font-size:clamp(1.7rem,3.2vw,2.3rem); line-height:1.2; margin:.35rem 0 .75rem; }
+#voz-performance .vp-grid { display:grid; gap:1rem; align-items:stretch; }
+#voz-performance .vp-grid-two { grid-template-columns:repeat(2,minmax(0,1fr)); }
+#voz-performance .vp-grid-three { grid-template-columns:repeat(3,minmax(0,1fr)); }
+#voz-performance .vp-reference { border:1px solid rgba(158,212,226,.13); border-radius:12px; background:linear-gradient(145deg,rgba(20,40,52,.22),rgba(17,22,25,.22)); overflow:hidden; min-width:0; }
+#voz-performance .vp-card-link { display:flex; height:100%; flex-direction:column; text-decoration:none; color:var(--vp-ink); }
+#voz-performance .vp-card-link:focus-visible { outline-offset:-3px; }
+#voz-performance .vp-reference:hover { border-color:var(--accent-slate); }
+#voz-performance .vp-thumb { position:relative; aspect-ratio:16/9; overflow:hidden; background:var(--surface-color); }
+#voz-performance .vp-thumb img { width:100%; height:100%; object-fit:cover; display:block; transition:transform .25s ease; }
+#voz-performance .vp-card-link:hover img { transform:scale(1.025); }
+#voz-performance .vp-play { position:absolute; left:.95rem; bottom:.85rem; width:2.45rem; height:2.45rem; display:grid; place-items:center; border:1px solid rgba(232,237,239,.65); background:rgba(7,11,13,.84); color:#fff; border-radius:50%; font-size:.82rem; padding-left:.12rem; }
+#voz-performance .vp-card-body { padding:1.05rem 1rem .95rem; display:flex; flex:1; flex-direction:column; gap:.34rem; }
+#voz-performance .vp-card-body .vp-eyebrow { font-size:.63rem; }
+#voz-performance .vp-card-body h3 { font-size:1.24rem; line-height:1.24; font-weight:400; }
+#voz-performance .vp-card-body>p:not(.vp-eyebrow) { color:var(--vp-muted); font-size:.84rem; line-height:1.46; }
+#voz-performance .vp-watch { margin-top:auto; padding-top:.65rem; color:var(--vp-accent); font-size:.73rem; font-weight:600; }
+#voz-performance .vp-demo-call { display:flex; gap:1rem; align-items:center; justify-content:space-between; margin-top:1rem; padding:1rem; border:1px solid rgba(158,212,226,.14); border-radius:10px; background:rgba(30,58,61,.16); }
+#voz-performance .vp-demo-call p,#voz-performance .vp-adapt p { font-size:.85rem; color:var(--vp-muted); }
+#voz-performance .vp-demo-call strong,#voz-performance .vp-adapt strong { color:var(--vp-ink); font-weight:500; }
+#voz-performance .vp-adapt { padding:1rem 1.2rem; border-left:2px solid var(--accent-verde-azulado); background:rgba(30,58,61,.14); }
+#voz-performance .vp-end { margin:3rem 0 1rem; padding:2rem 1.5rem; border-radius:12px; border:1px solid rgba(158,212,226,.16); background:linear-gradient(135deg,rgba(30,58,61,.30),rgba(10,13,15,.54)); text-align:center; }
+#voz-performance .vp-end p { color:var(--vp-muted); }
+#voz-performance .vp-end .vp-actions { justify-content:center; }
+.vp-services-entry { margin:0 0 1.65rem; padding:1.1rem 1.25rem; display:flex; align-items:center; gap:1rem; justify-content:space-between; border-left:2px solid var(--accent-verde-azulado); background:rgba(30,58,61,.24); }
+.vp-services-entry p { color:var(--text-secondary); font-size:.85rem; }
+.vp-services-entry h2 { font-weight:400; font-size:1.25rem; color:var(--text-primary); }
+.vp-services-entry button { font:inherit; border:1px solid var(--border-active); color:var(--accent-light); border-radius:6px; padding:.6rem .8rem; background:var(--surface-color); cursor:pointer; white-space:nowrap; min-height:44px; font-size:.82rem; }
+@media (min-width:821px) and (max-width:1180px) { nav.main-nav {gap:.78rem;} nav.main-nav button {font-size:.74rem;} }
+@media (max-width:700px) {
+#voz-performance .vp-hero { grid-template-columns:1fr; }
+#voz-performance .vp-portrait { max-width:340px; }
+#voz-performance .vp-portrait img { aspect-ratio:4/3; }
+#voz-performance .vp-summary { grid-template-columns:repeat(2,minmax(0,1fr)); margin-bottom:2rem;}
+#voz-performance .vp-summary>div:nth-child(2) { border-right:0; }
+#voz-performance .vp-summary>div:nth-child(-n+2) { border-bottom:1px solid rgba(158,212,226,.11); }
+#voz-performance .vp-grid-three { grid-template-columns:repeat(2,minmax(0,1fr)); }
+#voz-performance .vp-demo-call,.vp-services-entry { align-items:flex-start; flex-direction:column; }
+}
+@media(max-width:500px) { #voz-performance .vp-grid { grid-template-columns:1fr; } #voz-performance .vp-actions>a { width:100%; } }
+
 </style>
 </head>
 <body>
@@ -800,6 +868,7 @@ nav.main-nav button { font-size: 0.76rem; letter-spacing: 0.1em; }
 <button class="nav-btn" onclick="switchTab('investigacion')">Investigación</button>
 <button class="nav-btn" onclick="switchTab('escritos')">Escritos</button>
 <button class="nav-btn" onclick="switchTab('servicios')">Servicios</button>
+<button class="nav-btn" onclick="switchTab('voz-performance')">Voz</button>
 <button class="nav-btn" onclick="switchTab('biocv')">BIO / CV</button>
 <button class="nav-btn" onclick="switchTab('contacto')">Contacto</button>
 </nav>
@@ -1387,6 +1456,7 @@ nav.main-nav button { font-size: 0.76rem; letter-spacing: 0.1em; }
 <p class="section-lead">DUBERLY desarrolla proyectos profesionales donde arte, tecnología, mediación y aprendizaje se articulan según las necesidades de personas, equipos e instituciones. Parte de este trabajo se canaliza desde UMBRAL SONORO SpA, empresa cultural formalizada en 2026.</p>
 </div>
 
+<div class="vp-services-entry"><div><h2>Voz &amp; performance</h2><p>Servicio profesional de locución, canto de sesión, conducción y adaptación creativa.</p></div><button type="button" onclick="switchTab('voz-performance')">Ver portafolio de voz ↗</button></div>
 <div class="card-grid service-grid">
 <article class="home-access-card">
 <div>
@@ -1431,6 +1501,51 @@ nav.main-nav button { font-size: 0.76rem; letter-spacing: 0.1em; }
 <div class="services-cta">
 <a href="mailto:duberlysp@gmail.com?subject=Consulta%20de%20servicios%20%E2%80%94%20DUBERLY" class="discrete-link">Solicitar una propuesta <span class="arrow" aria-hidden="true">↗</span></a>
 </div>
+</section>
+
+<!-- VOZ Y PERFORMANCE · PORTAFOLIO PROFESIONAL -->
+<section id="voz-performance" class="tab-content" aria-labelledby="vp-title">
+<div class="vp-hero">
+<div class="vp-hero-copy">
+<p class="vp-eyebrow">PORTAFOLIO PROFESIONAL · CHILE</p>
+<h1 id="vp-title">Voz &amp; performance</h1>
+<p class="vp-subtitle" lang="en">Voice artist · Session singer · Host · Creative professional</p>
+<p class="vp-lead">DUBERLY es un artista vocal chileno con 20 años de trayectoria musical. La voz como instrumento de interpretación, comunicación y encuentro: del documental a la escena, del estudio a la conversación.</p>
+<p class="vp-intro">Servicios para productoras audiovisuales, compositores, agencias, proyectos educativos e instituciones culturales. Locución en español latinoamericano; interpretación cantada en distintos idiomas; conducción y adaptación creativa de contenidos del inglés al español.</p>
+<div class="vp-actions"><a class="vp-primary" href="mailto:duberlysp@gmail.com?subject=Consulta%20de%20voz%20y%20performance%20%E2%80%94%20DUBERLY">Consultar disponibilidad <span aria-hidden="true">↗</span></a><a class="vp-secondary" href="https://www.fiverr.com/ylrebud/record-an-expressive-latin-american-spanish-male-voice-over" target="_blank" rel="noopener noreferrer">Contratar locución en Fiverr <span aria-hidden="true">↗</span></a></div>
+</div>
+<figure class="vp-portrait"><img src="./duberly-retrato-inicio.jpg" alt="Retrato de DUBERLY, artista vocal chileno" loading="lazy" decoding="async"><figcaption>DUBERLY · VOZ / ESCENA / CREACIÓN</figcaption></figure>
+</div>
+<div class="vp-summary" aria-label="Servicios">
+<div><span>01</span><strong>Locución</strong><small>Documental y voz en off</small></div>
+<div><span>02</span><strong>Canto de sesión</strong><small>Voz principal, coros y armonías</small></div>
+<div><span>03</span><strong>Conducción</strong><small>Animación, moderación y podcast</small></div>
+<div><span>04</span><strong>Adaptación</strong><small>Inglés → español</small></div>
+</div>
+<div class="vp-service">
+<div class="vp-service-head"><p class="vp-eyebrow">01 / VOICE-OVER &amp; NARRATION</p><h2>Locución y voz en off</h2><p>Documentales, contenidos educativos, institucionales, poesía y guiones publicitarios. Interpretación cálida y expresiva en español latinoamericano, con atención a ritmo, fraseo, pronunciación y sentido del texto.</p></div>
+<div class="vp-grid vp-grid-two"><article class="vp-reference"><a class="vp-card-link" href="https://www.youtube.com/watch?v=-CinPIEEd2k&amp;t=5s" target="_blank" rel="noopener noreferrer" aria-label="Ver La guitarra chilena de sur a norte — LOCUCIÓN · DOCUMENTAL en YouTube, abre una pestaña nueva"><div class="vp-thumb"><img src="https://i.ytimg.com/vi/-CinPIEEd2k/hqdefault.jpg" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" width="480" height="360"><span class="vp-play" aria-hidden="true">▶</span></div><div class="vp-card-body"><p class="vp-eyebrow">LOCUCIÓN · DOCUMENTAL</p><h3>La guitarra chilena de sur a norte</h3><p>Registro documental · voz de Duberly</p><span class="vp-watch">Ver en YouTube <span aria-hidden="true">↗</span></span></div></a></article>
+<article class="vp-reference"><a class="vp-card-link" href="https://www.youtube.com/watch?v=ZRFvLSf3EHo" target="_blank" rel="noopener noreferrer" aria-label="Ver Explorando el talento musical — VOZ EN OFF · EDUCACIÓN en YouTube, abre una pestaña nueva"><div class="vp-thumb"><img src="https://i.ytimg.com/vi/ZRFvLSf3EHo/hqdefault.jpg" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" width="480" height="360"><span class="vp-play" aria-hidden="true">▶</span></div><div class="vp-card-body"><p class="vp-eyebrow">VOZ EN OFF · EDUCACIÓN</p><h3>Explorando el talento musical</h3><p>Escuela Popular de Artes · locución educativa</p><span class="vp-watch">Ver en YouTube <span aria-hidden="true">↗</span></span></div></a></article></div>
+<div class="vp-demo-call"><div><strong>Demos de poesía y documental</strong><p>Escucha las muestras y solicita un presupuesto de locución en el perfil profesional de Fiverr.</p></div><a href="https://www.fiverr.com/ylrebud/record-an-expressive-latin-american-spanish-male-voice-over" target="_blank" rel="noopener noreferrer" class="vp-secondary">Escuchar demos y contratar ↗</a></div>
+</div>
+<div class="vp-service">
+<div class="vp-service-head"><p class="vp-eyebrow">02 / SESSION SINGING</p><h2>Canto e interpretación vocal</h2><p>Grabación de voces principales, coros y armonías para productores, compositores y proyectos audiovisuales. Experiencia de creación musical, interpretación escénica y colaboración intercultural.</p></div>
+<div class="vp-grid vp-grid-two"><article class="vp-reference"><a class="vp-card-link" href="https://www.youtube.com/watch?v=aQDfEzSZZhg&amp;list=RDaQDfEzSZZhg&amp;start_radio=1" target="_blank" rel="noopener noreferrer" aria-label="Ver Festival Teresa de Bolívar — EN VIVO · CANARIAS · 2024 en YouTube, abre una pestaña nueva"><div class="vp-thumb"><img src="https://i.ytimg.com/vi/aQDfEzSZZhg/hqdefault.jpg" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" width="480" height="360"><span class="vp-play" aria-hidden="true">▶</span></div><div class="vp-card-body"><p class="vp-eyebrow">EN VIVO · CANARIAS · 2024</p><h3>Festival Teresa de Bolívar</h3><p>Resumen del festival · selección principal</p><span class="vp-watch">Ver en YouTube <span aria-hidden="true">↗</span></span></div></a></article>
+<article class="vp-reference"><a class="vp-card-link" href="https://www.youtube.com/watch?v=imUTfAo7UTE&amp;t=137s" target="_blank" rel="noopener noreferrer" aria-label="Ver El mañana y la música sin fronteras — TEDx · HINDI en YouTube, abre una pestaña nueva"><div class="vp-thumb"><img src="https://i.ytimg.com/vi/imUTfAo7UTE/hqdefault.jpg" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" width="480" height="360"><span class="vp-play" aria-hidden="true">▶</span></div><div class="vp-card-body"><p class="vp-eyebrow">TEDx · HINDI</p><h3>El mañana y la música sin fronteras</h3><p>TEDxPlazaSotomayor · interpretación vocal en hindi</p><span class="vp-watch">Ver en YouTube <span aria-hidden="true">↗</span></span></div></a></article>
+<article class="vp-reference"><a class="vp-card-link" href="https://www.youtube.com/watch?v=q-3cWbYhEgo&amp;list=RDq-3cWbYhEgo&amp;start_radio=1" target="_blank" rel="noopener noreferrer" aria-label="Ver Hop Hop — CANTO · INGLÉS en YouTube, abre una pestaña nueva"><div class="vp-thumb"><img src="https://i.ytimg.com/vi/q-3cWbYhEgo/hqdefault.jpg" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" width="480" height="360"><span class="vp-play" aria-hidden="true">▶</span></div><div class="vp-card-body"><p class="vp-eyebrow">CANTO · INGLÉS</p><h3>Hop Hop</h3><p>Duo Malikì y Ensamble Transatlántico de Folk Chileno · canto en inglés</p><span class="vp-watch">Ver en YouTube <span aria-hidden="true">↗</span></span></div></a></article>
+<article class="vp-reference"><a class="vp-card-link" href="https://www.youtube.com/watch?v=DKkh_qffkS8&amp;list=RDDKkh_qffkS8&amp;start_radio=1&amp;t=1194s" target="_blank" rel="noopener noreferrer" aria-label="Ver Festival Teresa de Bolívar — TELEVISIÓN · CANARIAS · 2024 en YouTube, abre una pestaña nueva"><div class="vp-thumb"><img src="https://i.ytimg.com/vi/DKkh_qffkS8/hqdefault.jpg" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" width="480" height="360"><span class="vp-play" aria-hidden="true">▶</span></div><div class="vp-card-body"><p class="vp-eyebrow">TELEVISIÓN · CANARIAS · 2024</p><h3>Festival Teresa de Bolívar</h3><p>Registro televisado de la interpretación · desde 19:54</p><span class="vp-watch">Ver en YouTube <span aria-hidden="true">↗</span></span></div></a></article></div>
+</div>
+<div class="vp-service">
+<div class="vp-service-head"><p class="vp-eyebrow">03 / HOSTING &amp; MODERATION</p><h2>Animación, moderación y conducción</h2><p>Presentación escénica, animación de actividades culturales e institucionales, entrevistas, conversatorios y proyectos de podcast. Una voz que crea contexto, sostiene el diálogo y acompaña al público.</p></div>
+<div class="vp-grid vp-grid-three"><article class="vp-reference"><a class="vp-card-link" href="https://www.youtube.com/watch?v=O-lWg0KWJYM&amp;t=3219s" target="_blank" rel="noopener noreferrer" aria-label="Ver 25 años de la Escuela Popular de Artes — ANIMACIÓN · ESCENA en YouTube, abre una pestaña nueva"><div class="vp-thumb"><img src="https://i.ytimg.com/vi/O-lWg0KWJYM/hqdefault.jpg" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" width="480" height="360"><span class="vp-play" aria-hidden="true">▶</span></div><div class="vp-card-body"><p class="vp-eyebrow">ANIMACIÓN · ESCENA</p><h3>25 años de la Escuela Popular de Artes</h3><p>Teatro Municipal de Viña del Mar · conducción en vivo</p><span class="vp-watch">Ver en YouTube <span aria-hidden="true">↗</span></span></div></a></article>
+<article class="vp-reference"><a class="vp-card-link" href="https://www.youtube.com/watch?v=4UP7Jy-PdYU" target="_blank" rel="noopener noreferrer" aria-label="Ver Desde la Memoria — MODERACIÓN · 2023 en YouTube, abre una pestaña nueva"><div class="vp-thumb"><img src="https://i.ytimg.com/vi/4UP7Jy-PdYU/hqdefault.jpg" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" width="480" height="360"><span class="vp-play" aria-hidden="true">▶</span></div><div class="vp-card-body"><p class="vp-eyebrow">MODERACIÓN · 2023</p><h3>Desde la Memoria</h3><p>Conversatorio con Tryo y Trappo Banda · Escuela Popular de Artes</p><span class="vp-watch">Ver en YouTube <span aria-hidden="true">↗</span></span></div></a></article>
+<article class="vp-reference"><a class="vp-card-link" href="https://youtu.be/gm0PzH7KULA?si=KMm01gM3WuW2bZGw" target="_blank" rel="noopener noreferrer" aria-label="Ver Génesis de un viaje sonoro — PODCAST · CONVERSACIÓN en YouTube, abre una pestaña nueva"><div class="vp-thumb"><img src="https://i.ytimg.com/vi/gm0PzH7KULA/hqdefault.jpg" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" width="480" height="360"><span class="vp-play" aria-hidden="true">▶</span></div><div class="vp-card-body"><p class="vp-eyebrow">PODCAST · CONVERSACIÓN</p><h3>Génesis de un viaje sonoro</h3><p>Folkcast · Ensamble Folk</p><span class="vp-watch">Ver en YouTube <span aria-hidden="true">↗</span></span></div></a></article></div>
+</div>
+<div class="vp-service">
+<div class="vp-service-head"><p class="vp-eyebrow">04 / CREATIVE ADAPTATION</p><h2>Traducción y adaptación creativa</h2><p>Adaptación del inglés al español, especialmente para guiones, proyectos culturales, educación y contenidos audiovisuales. Atención al sentido, la musicalidad de la frase y su contexto de recepción. Inglés B2; español nativo.</p></div>
+<div class="vp-adapt"><p><strong>Cuéntame tu proyecto.</strong><br>Guion, formato, audiencia, propósito y plazos nos permiten definir el alcance de la colaboración. Las condiciones de uso de la voz se acuerdan por proyecto; no se ofrece licencia para clonación de voz ni entrenamiento de IA.</p></div>
+</div>
+<div class="vp-end"><h2>¿Trabajamos juntos?</h2><p>Desde Valparaíso, Chile, para proyectos locales e internacionales.</p><div class="vp-actions"><a class="vp-primary" href="mailto:duberlysp@gmail.com?subject=Consulta%20de%20voz%20y%20performance%20%E2%80%94%20DUBERLY">Solicitar una propuesta ↗</a><a class="vp-secondary" href="https://www.fiverr.com/ylrebud/record-an-expressive-latin-american-spanish-male-voice-over" target="_blank" rel="noopener noreferrer">Ver servicio de locución ↗</a></div></div>
 </section>
 
 <!-- BIO / CV -->
@@ -1793,7 +1908,7 @@ nav.main-nav button { font-size: 0.76rem; letter-spacing: 0.1em; }
 <img id="lightboxImg" src="" alt="Imagen ampliada">
 </div>
 <!-- SCRIPT DE NAVEGACIÓN Y MODALES -->
-<script> function enterSite(targetTab = 'inicio') { document.body.classList.add('inside-site'); switchTab(targetTab); } function returnToCover() { document.body.classList.remove('inside-site'); window.scrollTo({ top: 0, behavior: 'smooth' }); } function switchTab(tabId) { if (!document.body.classList.contains('inside-site')) { document.body.classList.add('inside-site'); } document.querySelectorAll('.tab-content').forEach(el => el.classList.remove('active')); document.querySelectorAll('.main-nav button').forEach(el => el.classList.remove('active')); const target = document.getElementById(tabId); if (target) { target.classList.add('active'); } const navButtons = document.querySelectorAll('.main-nav button'); navButtons.forEach(btn => { const onclickAttr = btn.getAttribute('onclick') || ''; if (onclickAttr.includes(`'${tabId}'`)) { btn.classList.add('active'); } }); window.scrollTo({ top: 0, behavior: 'smooth' }); } /* Funciones para Fichas Expandidas (Modales) */ function openModal(modalId) { const m = document.getElementById(modalId); if (m) m.classList.add('open'); } function closeModal(modalId) { const m = document.getElementById(modalId); if (m) m.classList.remove('open'); } /* Funciones para Lightbox */ function openLightbox(src) { const lb = document.getElementById('lightboxModal'); const img = document.getElementById('lightboxImg'); if (lb && img) { img.src = src; lb.classList.add('open'); } } function closeLightbox() { const lb = document.getElementById('lightboxModal'); if (lb) lb.classList.remove('open'); } document.getElementById('heroCover').addEventListener('keydown', function(e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); enterSite('inicio'); } }); let hasScrolled = false; window.addEventListener('wheel', function(e) { if (!document.body.classList.contains('inside-site') && e.deltaY > 10 && !hasScrolled) { hasScrolled = true; enterSite('inicio'); setTimeout(() => { hasScrolled = false; }, 1000); } }); /* Rocolas horizontales: la rueda recorre proyectos y libera la página al llegar a cada extremo */ document.querySelectorAll('.creation-carousel').forEach(carousel => { let wheelLocked = false; carousel.addEventListener('wheel', function(e) { if (window.innerWidth <= 820 || Math.abs(e.deltaY) < Math.abs(e.deltaX)) return; const maxScroll = carousel.scrollWidth - carousel.clientWidth; const goingForward = e.deltaY > 0; const canAdvance = goingForward ? carousel.scrollLeft < maxScroll - 4 : carousel.scrollLeft > 4; if (!canAdvance) return; e.preventDefault(); if (wheelLocked) return; wheelLocked = true; const card = carousel.querySelector('article'); const step = card ? card.getBoundingClientRect().width + 16 : carousel.clientWidth * 0.7; carousel.scrollBy({ left: goingForward ? step : -step, behavior: 'smooth' }); setTimeout(() => { wheelLocked = false; }, 420); }, { passive: false }); }); 
+<script> function enterSite(targetTab = 'inicio') { document.body.classList.add('inside-site'); switchTab(targetTab); } function returnToCover() { if (location.hash === '#voz-performance') history.replaceState(null, '', location.pathname + location.search); document.body.classList.remove('inside-site'); window.scrollTo({ top: 0, behavior: 'smooth' }); } function switchTab(tabId) { if (tabId === 'voz-performance') { if (location.hash !== '#voz-performance') history.replaceState(null, '', '#voz-performance'); } else if (location.hash === '#voz-performance') { history.replaceState(null, '', location.pathname + location.search); } if (!document.body.classList.contains('inside-site')) { document.body.classList.add('inside-site'); } document.querySelectorAll('.tab-content').forEach(el => el.classList.remove('active')); document.querySelectorAll('.main-nav button').forEach(el => el.classList.remove('active')); const target = document.getElementById(tabId); if (target) { target.classList.add('active'); } const navButtons = document.querySelectorAll('.main-nav button'); navButtons.forEach(btn => { const onclickAttr = btn.getAttribute('onclick') || ''; if (onclickAttr.includes(`'${tabId}'`)) { btn.classList.add('active'); } }); window.scrollTo({ top: 0, behavior: 'smooth' }); } /* Funciones para Fichas Expandidas (Modales) */ function openModal(modalId) { const m = document.getElementById(modalId); if (m) m.classList.add('open'); } function closeModal(modalId) { const m = document.getElementById(modalId); if (m) m.classList.remove('open'); } /* Funciones para Lightbox */ function openLightbox(src) { const lb = document.getElementById('lightboxModal'); const img = document.getElementById('lightboxImg'); if (lb && img) { img.src = src; lb.classList.add('open'); } } function closeLightbox() { const lb = document.getElementById('lightboxModal'); if (lb) lb.classList.remove('open'); } document.getElementById('heroCover').addEventListener('keydown', function(e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); enterSite('inicio'); } }); let hasScrolled = false; window.addEventListener('wheel', function(e) { if (!document.body.classList.contains('inside-site') && e.deltaY > 10 && !hasScrolled) { hasScrolled = true; enterSite('inicio'); setTimeout(() => { hasScrolled = false; }, 1000); } }); /* Rocolas horizontales: la rueda recorre proyectos y libera la página al llegar a cada extremo */ document.querySelectorAll('.creation-carousel').forEach(carousel => { let wheelLocked = false; carousel.addEventListener('wheel', function(e) { if (window.innerWidth <= 820 || Math.abs(e.deltaY) < Math.abs(e.deltaX)) return; const maxScroll = carousel.scrollWidth - carousel.clientWidth; const goingForward = e.deltaY > 0; const canAdvance = goingForward ? carousel.scrollLeft < maxScroll - 4 : carousel.scrollLeft > 4; if (!canAdvance) return; e.preventDefault(); if (wheelLocked) return; wheelLocked = true; const card = carousel.querySelector('article'); const step = card ? card.getBoundingClientRect().width + 16 : carousel.clientWidth * 0.7; carousel.scrollBy({ left: goingForward ? step : -step, behavior: 'smooth' }); setTimeout(() => { wheelLocked = false; }, 420); }, { passive: false }); }); 
 /* INVESTIGACIÓN — MICELIO CULTURAL */
 (function () {
   const svg = document.getElementById('micelioSvg');
@@ -2206,6 +2321,10 @@ nav.main-nav button { font-size: 0.76rem; letter-spacing: 0.1em; }
     };
   }
 })();
+</script>
+<script>
+if (location.hash === '#voz-performance') enterSite('voz-performance');
+window.addEventListener('hashchange', function () { if (location.hash === '#voz-performance') enterSite('voz-performance'); });
 </script>
 </body>
 </html> 
